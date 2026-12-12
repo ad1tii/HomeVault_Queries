@@ -2,7 +2,7 @@
 
 > A relational database for tracking household assets, their purchases, warranties and maintenance history, built with **Microsoft SQL Server (T-SQL)**.
 
-**Course:** Advanced Database Management Systems (ADBMS) &nbsp;|&nbsp; **Course Code:** 26MCAA06
+**Course:** Advanced Database Management Systems (ADBMS)
 
 ---
 
@@ -138,7 +138,7 @@ Problem statement, requirements and schema design.
 
 ```
 HomeVault/
-├── 26MCAA06_ALL PHASES PPT_ADBMS.pptx   # Final presentation (all phases)
+├── HomeVault_All_Phases_PPT.pptx        # Final presentation (all phases)
 ├── PHASE 1/                             # Proposal & design presentation
 ├── PHASE 2/
 │   ├── PHASE 2 QUERIES/                 # DDL, DML, basic & aggregate queries
@@ -172,4 +172,4 @@ HomeVault/
 ## 📊 Presentation
 
 The complete project presentation, covering all four phases, is in
-[`26MCAA06_ALL PHASES PPT_ADBMS.pptx`](26MCAA06_ALL%20PHASES%20PPT_ADBMS.pptx).
+[`HomeVault_All_Phases_PPT.pptx`](HomeVault_All_Phases_PPT.pptx).
